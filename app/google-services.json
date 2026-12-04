@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321408472561",
+    "project_id": "findit-ai-7bcfa",
+    "storage_bucket": "findit-ai-7bcfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321408472561:android:65346911f25e994261e050",
+        "android_client_info": {
+          "package_name": "com.findit.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDruvHS191gO1UyNFAvKq-1gmAXEuSlIps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
