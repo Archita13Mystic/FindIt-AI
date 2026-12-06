@@ -1,7 +1,7 @@
 # FindIt AI – AI-Powered Lost & Found Android Application
 
 FindIt AI is an Android application designed to make reporting and recovering lost belongings easier. It connects people who have lost items with those who have found them, using AI-powered matching to suggest potentially related listings.
-![Home Screenshot](./screenshots/home.png)
+
 ## Features
 
 - **User Authentication:** Register, sign in, email verification and password recovery using Firebase Authentication.
