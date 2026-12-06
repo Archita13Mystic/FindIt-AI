@@ -17,25 +17,25 @@ FindIt AI is an Android application designed to make reporting and recovering lo
 
 ### Home Screen
 
-![Home Screen](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\home.png)
+![Home Screen](screenshots\home.png)
 
 ### Browse Listings
-![Browse Listings](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\listings.png)
+![Browse Listings](screenshots\listings.png)
 
 ### Report Item
-![Report Item](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\report-item.png)
+![Report Item](screenshots\report-item.png)
 
 ### AI Matching
-![AI Matching](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\ai-matching.png)
+![AI Matching](screenshots\ai-matching.png)
 
 ### Claim Management
-![Claims](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\claims.png)
+![Claims](screenshots\claims.png)
 
 ### Messages
-![Messages](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\messages.png)
+![Messages](screenshots\messages.png)
 
 ### In-App Chat
-![In-App Chat](C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\in-app-chat.png)
+![In-App Chat](screenshots\in-app-chat.png)
 
 ## Tech Stack
 
