@@ -17,25 +17,25 @@ FindIt AI is an Android application designed to make reporting and recovering lo
 ## Screenshots
 
 ### Home Screen
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\home.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\home.png" width="150" />
 
 ### Browse Listings
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\listings.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\listings.png" width="150" />
 
 ### Report Item
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\report-item.png" width="250" />
+<img src="screenshots\report-item.png" width="150" />
 
 ### AI Matching
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\ai-matching.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\ai-matching.png" width="150" />
 
 ### Claim Management
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\claims.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\claims.png" width="150" />
 
 ### Messages
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\messages.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\messages.png" width="150" />
 
 ### In-App Chat
-<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\in-app-chat.png" width="250" />
+<img src="C:\Users\PC\AndroidStudioProjects\FindItAI\screenshots\in-app-chat.png" width="150" />
 
 ## Tech Stack
 
